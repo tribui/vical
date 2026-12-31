@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="heritage_bg">#FAF7F2</color>
+    <color name="heritage_surface">#FFFFFF</color>
+    <color name="heritage_vermilion">#B83227</color>
+    <color name="heritage_vermilion_dark">#8E2118</color>
+    <color name="heritage_ink">#1F1B18</color>
+    <color name="heritage_muted">#70665C</color>
+    <color name="heritage_border">#E5DCD0</color>
+    <color name="heritage_jade">#1E7A63</color>
+    <color name="heritage_gold">#B07E18</color>
+    <color name="widget_header_text">#FFF9F2</color>
+</resources>

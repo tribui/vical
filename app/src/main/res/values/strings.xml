@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lịch Vạn Niên</string>
+    <string name="widget_name">Lịch Âm Dương Hôm Nay</string>
+    <string name="widget_description">Hiển thị ngày Dương lịch, Âm lịch và Can Chi hôm nay</string>
+</resources>

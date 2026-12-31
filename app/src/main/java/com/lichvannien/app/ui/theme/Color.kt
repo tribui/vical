@@ -1,0 +1,42 @@
+package com.lichvannien.app.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Option A: Modern Heritage Almanac — Light Palette
+val IvoryBg = Color(0xFFFAF7F2)
+val PaperWhite = Color(0xFFFFFFFF)
+val WarmParchment = Color(0xFFF2ECE1)
+val HairlineLight = Color(0xFFE5DCD0)
+val CharcoalInk = Color(0xFF1F1B18)
+val WarmMuted = Color(0xFF70665C)
+val Vermilion = Color(0xFFB83227)
+val VermilionDark = Color(0xFF8E2118)
+val VermilionSoft = Color(0x1DB83227)
+val JadeGreen = Color(0xFF1E7A63)
+val JadeSoft = Color(0x1C1E7A63)
+val AntiqueGold = Color(0xFFB07E18)
+val GoldSoft = Color(0x22B07E18)
+val IndigoTag = Color(0xFF3B5998)
+val IndigoSoft = Color(0x1E3B5998)
+val PlumTag = Color(0xFF8B4C70)
+val PlumSoft = Color(0x1E8B4C70)
+val NavBarLight = Color(0xFFF6F1E8)
+
+// Option A: Modern Heritage Almanac — Dark Palette
+val DarkBg = Color(0xFF161311)
+val DarkSurface = Color(0xFF221D1A)
+val DarkSurfaceAlt = Color(0xFF2C2521)
+val DarkBorder = Color(0xFF3B322C)
+val DarkText = Color(0xFFF5EFE6)
+val DarkMuted = Color(0xFFB0A59A)
+val DarkVermilion = Color(0xFFE36559)
+val DarkVermilionSoft = Color(0x2CE36559)
+val DarkJade = Color(0xFF54C4A2)
+val DarkJadeSoft = Color(0x2854C4A2)
+val DarkGold = Color(0xFFE2B55A)
+val DarkGoldSoft = Color(0x2AE2B55A)
+val DarkIndigo = Color(0xFF80A8F0)
+val DarkIndigoSoft = Color(0x2880A8F0)
+val DarkPlum = Color(0xFFD494B8)
+val DarkPlumSoft = Color(0x28D494B8)
+val NavBarDark = Color(0xFF1B1714)
