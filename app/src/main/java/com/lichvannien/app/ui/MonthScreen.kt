@@ -36,7 +36,10 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.PlatformTextStyle
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.LineHeightStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -317,31 +320,51 @@ private fun MonthDayCell(
             verticalArrangement = Arrangement.SpaceBetween,
         ) {
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(24.dp),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
+                val baseNumberStyle = TextStyle(
+                    fontSize = 12.sp,
+                    lineHeight = 12.sp,
+                    textAlign = TextAlign.Center,
+                    fontFeatureSettings = "tnum",
+                    platformStyle = PlatformTextStyle(includeFontPadding = false),
+                    lineHeightStyle = LineHeightStyle(
+                        alignment = LineHeightStyle.Alignment.Center,
+                        trim = LineHeightStyle.Trim.Both,
+                    ),
+                )
                 if (isToday) {
                     Box(
                         modifier = Modifier
-                            .size(21.dp)
+                            .size(24.dp)
                             .clip(CircleShape)
                             .background(accents.vermilion),
                         contentAlignment = Alignment.Center,
                     ) {
                         Text(
                             text = "${almanac.solar.dayOfMonth}",
-                            fontSize = 11.sp,
-                            fontWeight = FontWeight.Bold,
-                            color = Color.White,
+                            style = baseNumberStyle.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = Color.White,
+                            ),
+                            maxLines = 1,
+                            softWrap = false,
                         )
                     }
                 } else {
                     Text(
                         text = "${almanac.solar.dayOfMonth}",
-                        fontSize = 12.sp,
-                        fontWeight = FontWeight.SemiBold,
-                        color = if (isWeekend && inMonth) accents.vermilion else MaterialTheme.colorScheme.onSurface,
+                        style = baseNumberStyle.copy(
+                            fontWeight = FontWeight.SemiBold,
+                            color = if (isWeekend && inMonth) accents.vermilion else MaterialTheme.colorScheme.onSurface,
+                        ),
+                        maxLines = 1,
+                        softWrap = false,
+                        modifier = Modifier.padding(start = 2.dp),
                     )
                 }
 
